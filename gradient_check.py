@@ -5,11 +5,11 @@ from neuralnetwork.losses import cross_entropy
 
 rng = np.random.default_rng(42)
 
-X = rng.random((4, 1))
+X = rng.random((4, 3))
 
 Y = np.array([
-    [1],
-    [0]
+    [1, 0, 1],
+    [0, 1, 0]
 ])
 
 W1 = rng.standard_normal((5, 4))
